@@ -6,6 +6,19 @@
 
 **In short:** a WordPress site built as a custom theme, with no plugins, and a React Native / Expo app. Both share one custom REST API. The product goes from recipes to meal planning, then to the shopping list and to local shops and producers. It also includes local orders, a professional area, and a back-office.
 
+
+## Screenshots
+
+Public pages of the WordPress site, and demo-mode screens of the mobile app. More detail is in [screenshots/README.md](screenshots/README.md).
+
+| WordPress homepage | WordPress vendor space |
+|---|---|
+| ![WordPress homepage with the logo, banner, hero image and four entry cards](screenshots/web-home.png) | ![Professional vendor space: products, points of sale and the product sheet](screenshots/web-vendor.png) |
+
+| Mobile search | Mobile filters | Mobile recipe | Mobile planning |
+|---|---|---|---|
+| ![Mobile search results](screenshots/mobile-search.png) | ![Mobile search filters](screenshots/mobile-filters.png) | ![Mobile recipe detail](screenshots/mobile-recipe.png) | ![Mobile meal planning calendar](screenshots/mobile-planning.png) |
+
 ## Progress since November 14, 2026
 
 Work with Grok Bot started on GitHub on November 14, 2026.
@@ -77,12 +90,32 @@ The native app is built. It is no longer only planned.
 - **Connected to the real API:** authentication, catalog, search and recipe pages, referentials, planning, reviews, contact, profile and preferences.
 - **Demo mode:** isolated, and off unless explicitly enabled for local visual checks with fictional data.
 
+
+## Code excerpts
+
+Standalone excerpts from the private repositories. See also [examples/README.md](examples/README.md).
+
+- Custom vanilla JavaScript autocomplete, no jQuery:
+  - [`examples/web/autocomplete/core.js`](examples/web/autocomplete/core.js)
+  - [`examples/web/autocomplete/ajax.js`](examples/web/autocomplete/ajax.js)
+  - [`examples/web/autocomplete/select.js`](examples/web/autocomplete/select.js)
+  - [`examples/web/autocomplete/address.js`](examples/web/autocomplete/address.js)
+- [`examples/web/logique-commune.php`](examples/web/logique-commune.php) — shared PHP helper so one business function can answer both an AJAX action and a REST route.
+- [`examples/mobile/tokenStorage.ts`](examples/mobile/tokenStorage.ts) — token storage with SecureStore on iOS and Android, and memory only on the web.
+- [`examples/mobile/api.ts`](examples/mobile/api.ts) — hardened REST client: one shared renewal on 401, ETag cache, timeouts and response-size limit.
+
 ## Documentation in this repository
 
 - [Architecture overview](architecture/overview.md)
 - [Security approach](security.md)
 - [How the project is built with Grok Bot](workflow.md)
+- [Screenshots](screenshots/README.md)
 - [Code excerpts](examples/README.md)
+
+
+## Why Grok for Builders
+
+With Grok for Builders (Ultra / early access), Christophe wants to finish wiring and polishing the React Native / Expo mobile app alongside the WordPress REST API (`cuisine/v1`), and complete security hardening (CSP cleanup and full test coverage) ahead of production launch. Beyond this project, he also wants to explore new programming languages and different kinds of development — including building a mobile game with Unity — and test new models and agent workflows on real codebases. Having built solo so far while limited to consumer/premium subscriptions, this access would let him reach his full potential.
 
 ## Background
 
