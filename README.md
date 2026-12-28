@@ -121,6 +121,6 @@ With Grok for Builders (Ultra / early access), Christophe wants to finish wiring
 
 This is Christophe's **first development project**. His only prior training is an **OpenClassrooms WordPress course, around 2024**. He has been the **sole developer** for about two years.
 
-For the past two years, he has built the project **self-funded, using only consumer and premium AI subscriptions (such as X / Grok)**, with no development team and no enterprise budget. Since **November 14, 2026**, the code is on GitHub, and he works with a Grok Bot team. He remains the person who validates changes, tests them, and decides what is released.
+The project started about two years ago using **Grok chat and VS Code**. Working solo locally, Christophe had no need for GitHub at first, and built everything **self-funded, using only consumer and premium AI subscriptions (such as X / Grok)**, with no development team and no enterprise budget. Since **November 14, 2026**, the code has been on GitHub and he has been using **Grok Bot** in a more structured way, while remaining the person who validates changes, tests them, and decides what is released.
 
 The source code, the database schema and the detailed API specification stay in the private repositories.
